@@ -1,0 +1,22 @@
+# virtual env
+.venv/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# downloaded TLE cache
+data/cache/
+
+# README example output & misc temp
+/track.csv
+*.log
+Thumbs.db
+
+# local tooling
+.claude/
+
+# editor
+.vscode/
+.idea/
